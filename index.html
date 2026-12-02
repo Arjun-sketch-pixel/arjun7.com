@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Arjun | Personal Portfolio — Tech, Hardware &amp; Automotive</title>
+    <meta name="description" content="Personal portfolio of Arjun — 16-year-old builder exploring custom PC hardware, automotive engineering, esports simulation, and high-speed tuning.">
+
+    <!-- Google Fonts: Poppins + Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Preload active Slide 1 centerpiece -->
+    <link rel="preload" as="image" href="assets/centerpiece-pc.webp">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-entering">
+    <!-- Live 120Hz Interpolated Color & Ambient Aura Backdrop -->
+    <div id="stage-backdrop" class="stage-backdrop" aria-hidden="true">
+        <div id="backdrop-glow" class="backdrop-glow"></div>
+    </div>
+
+    <!-- Full-Viewport Interactive Portfolio Showcase -->
+    <main id="showcase" class="showcase" aria-roledescription="carousel" aria-label="Arjun Portfolio Showcase">
+
+        <!-- ==================== SLIDE 1: PC BUILDS ==================== -->
+        <section class="slide is-active" data-slide="0" data-theme="#C2B0DC" aria-label="PC Builds">
+            <div class="stage">
+                <div class="layer layer-word" data-parallax="0.40">
+                    <span class="word-text" data-word="BUILDS">BUILDS</span>
+                </div>
+
+                <div class="layer layer-shadow" data-parallax="0.30">
+                    <div class="contact-shadow" style="left: calc(510 * var(--u)); top: calc(564 * var(--u)); width: calc(420 * var(--u)); height: calc(48 * var(--u));"></div>
+                    <div class="contact-shadow contact-shadow-soft" style="left: calc(250 * var(--u)); top: calc(648 * var(--u)); width: calc(160 * var(--u)); height: calc(28 * var(--u));"></div>
+                    <div class="contact-shadow contact-shadow-soft" style="left: calc(990 * var(--u)); top: calc(632 * var(--u)); width: calc(170 * var(--u)); height: calc(28 * var(--u));"></div>
+                </div>
+
+                <div class="layer layer-centerpiece" data-parallax="0.15">
+                    <img
+                        class="centerpiece-img"
+                        src="assets/centerpiece-pc.webp"
+                        alt="Custom liquid-cooled gaming PC tower"
+                        style="left: calc(527 * var(--u)); top: calc(130 * var(--u)); width: calc(386 * var(--u));"
+                        draggable="false"
+                    >
+                </div>
+
+                <div class="layer layer-orbit" data-parallax="0.55">
+                    <div class="orbit-item" style="left: calc(228 * var(--u)); top: calc(176 * var(--u)); width: calc(168 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: -14deg; --bob-dur: 3.8s; --bob-delay: -0.9s;">
+                            <img src="assets/tokens/pc-ram.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(245 * var(--u)); top: calc(478 * var(--u)); width: calc(144 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: 11deg; --bob-dur: 4.5s; --bob-delay: -2.4s;">
+                            <img src="assets/tokens/pc-fan.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(978 * var(--u)); top: calc(158 * var(--u)); width: calc(136 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: 16deg; --bob-dur: 3.4s; --bob-delay: -1.7s;">
+                            <img src="assets/tokens/pc-waterblock.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(1015 * var(--u)); top: calc(455 * var(--u)); width: calc(176 * var(--u)); transform: scaleX(-1);">
+                        <div class="orbit-bob" style="--base-rot: -9deg; --bob-dur: 4.8s; --bob-delay: -3.2s;">
+                            <img src="assets/tokens/pc-ssd.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(388 * var(--u)); top: calc(345 * var(--u)); width: calc(112 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: -18deg; --bob-dur: 4.1s; --bob-delay: -0.4s;">
+                            <img src="assets/tokens/pc-cpu.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="layer layer-corner" data-parallax="0.75">
+                    <div class="corner-item" style="left: calc(-10 * var(--u)); top: calc(575 * var(--u)); width: calc(250 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: -12deg; --bob-dur: 4.6s; --bob-delay: -1.3s;">
+                            <img src="assets/tokens/corner-lilac.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="corner-item" style="left: calc(1280 * var(--u)); top: calc(35 * var(--u)); width: calc(200 * var(--u)); transform: scaleX(-1);">
+                        <div class="orbit-bob" style="--base-rot: 18deg; --bob-dur: 3.9s; --bob-delay: -2.9s;">
+                            <img src="assets/tokens/corner-lilac.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 2: AUTOMOTIVE ==================== -->
+        <section class="slide" data-slide="1" data-theme="#B4D58A" aria-label="Automotive" hidden>
+            <div class="stage">
+                <div class="layer layer-word" data-parallax="0.40">
+                    <span class="word-text" data-word="MOTORS">MOTORS</span>
+                </div>
+
+                <div class="layer layer-shadow" data-parallax="0.30">
+                    <div class="contact-shadow" style="left: calc(465 * var(--u)); top: calc(516 * var(--u)); width: calc(510 * var(--u)); height: calc(52 * var(--u));"></div>
+                    <div class="contact-shadow contact-shadow-soft" style="left: calc(245 * var(--u)); top: calc(636 * var(--u)); width: calc(165 * var(--u)); height: calc(28 * var(--u));"></div>
+                    <div class="contact-shadow contact-shadow-soft" style="left: calc(1005 * var(--u)); top: calc(628 * var(--u)); width: calc(155 * var(--u)); height: calc(28 * var(--u));"></div>
+                </div>
+
+                <div class="layer layer-centerpiece" data-parallax="0.15">
+                    <img
+                        class="centerpiece-img"
+                        src="assets/centerpiece-car.webp"
+                        alt="Sculpted carbon-fiber and pearl-white hypercar"
+                        style="left: calc(440 * var(--u)); top: calc(215 * var(--u)); width: calc(560 * var(--u));"
+                        draggable="false"
+                    >
+                </div>
+
+                <div class="layer layer-orbit" data-parallax="0.55">
+                    <div class="orbit-item" style="left: calc(235 * var(--u)); top: calc(170 * var(--u)); width: calc(146 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: -12deg; --bob-dur: 3.6s; --bob-delay: -1.1s;">
+                            <img src="assets/tokens/car-rotor.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(248 * var(--u)); top: calc(478 * var(--u)); width: calc(134 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: 8deg; --bob-dur: 4.4s; --bob-delay: -2.8s;">
+                            <img src="assets/tokens/car-tach.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(995 * var(--u)); top: calc(150 * var(--u)); width: calc(120 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: 15deg; --bob-dur: 3.9s; --bob-delay: -0.5s;">
+                            <img src="assets/tokens/car-piston.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(1005 * var(--u)); top: calc(465 * var(--u)); width: calc(176 * var(--u)); transform: scaleX(-1);">
+                        <div class="orbit-bob" style="--base-rot: -11deg; --bob-dur: 4.9s; --bob-delay: -3.5s;">
+                            <img src="assets/tokens/car-aero.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(435 * var(--u)); top: calc(568 * var(--u)); width: calc(124 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: 14deg; --bob-dur: 4.2s; --bob-delay: -1.9s;">
+                            <img src="assets/tokens/car-wheel.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="layer layer-corner" data-parallax="0.75">
+                    <div class="corner-item" style="left: calc(-10 * var(--u)); top: calc(575 * var(--u)); width: calc(250 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: -8deg; --bob-dur: 4.7s; --bob-delay: -0.8s;">
+                            <img src="assets/tokens/corner-mint.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="corner-item" style="left: calc(1280 * var(--u)); top: calc(35 * var(--u)); width: calc(200 * var(--u)); transform: scaleX(-1);">
+                        <div class="orbit-bob" style="--base-rot: 22deg; --bob-dur: 3.5s; --bob-delay: -2.2s;">
+                            <img src="assets/tokens/corner-mint.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 3: GAMING ==================== -->
+        <section class="slide" data-slide="2" data-theme="#F3DA8A" aria-label="Gaming" hidden>
+            <div class="stage">
+                <div class="layer layer-word" data-parallax="0.40">
+                    <span class="word-text" data-word="GAMING">GAMING</span>
+                </div>
+
+                <div class="layer layer-shadow" data-parallax="0.30">
+                    <div class="contact-shadow" style="left: calc(520 * var(--u)); top: calc(544 * var(--u)); width: calc(400 * var(--u)); height: calc(46 * var(--u));"></div>
+                    <div class="contact-shadow contact-shadow-soft" style="left: calc(250 * var(--u)); top: calc(640 * var(--u)); width: calc(155 * var(--u)); height: calc(26 * var(--u));"></div>
+                    <div class="contact-shadow contact-shadow-soft" style="left: calc(1015 * var(--u)); top: calc(628 * var(--u)); width: calc(155 * var(--u)); height: calc(26 * var(--u));"></div>
+                </div>
+
+                <div class="layer layer-centerpiece" data-parallax="0.15">
+                    <img
+                        class="centerpiece-img"
+                        src="assets/centerpiece-gaming.webp"
+                        alt="Pro esports and sim-racing telemetry controller"
+                        style="left: calc(508 * var(--u)); top: calc(155 * var(--u)); width: calc(424 * var(--u));"
+                        draggable="false"
+                    >
+                </div>
+
+                <div class="layer layer-orbit" data-parallax="0.55">
+                    <div class="orbit-item" style="left: calc(242 * var(--u)); top: calc(174 * var(--u)); width: calc(128 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: -15deg; --bob-dur: 3.7s; --bob-delay: -1.4s;">
+                            <img src="assets/tokens/game-keycap.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(225 * var(--u)); top: calc(486 * var(--u)); width: calc(176 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: 7deg; --bob-dur: 4.3s; --bob-delay: -3.1s;">
+                            <img src="assets/tokens/game-telemetry.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(990 * var(--u)); top: calc(162 * var(--u)); width: calc(136 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: 13deg; --bob-dur: 3.3s; --bob-delay: -0.7s;">
+                            <img src="assets/tokens/game-headset.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(1005 * var(--u)); top: calc(468 * var(--u)); width: calc(138 * var(--u)); transform: scaleX(-1);">
+                        <div class="orbit-bob" style="--base-rot: -14deg; --bob-dur: 4.7s; --bob-delay: -2.1s;">
+                            <img src="assets/tokens/game-paddle.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(395 * var(--u)); top: calc(365 * var(--u)); width: calc(114 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: -10deg; --bob-dur: 4.0s; --bob-delay: -3.8s;">
+                            <img src="assets/tokens/game-crest.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="layer layer-corner" data-parallax="0.75">
+                    <div class="corner-item" style="left: calc(-10 * var(--u)); top: calc(575 * var(--u)); width: calc(250 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: -18deg; --bob-dur: 4.8s; --bob-delay: -1.6s;">
+                            <img src="assets/tokens/corner-yellow.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="corner-item" style="left: calc(1280 * var(--u)); top: calc(35 * var(--u)); width: calc(200 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: 16deg; --bob-dur: 3.6s; --bob-delay: -2.6s;">
+                            <img src="assets/tokens/corner-yellow.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 4: TUNING ==================== -->
+        <section class="slide" data-slide="3" data-theme="#F2AFC0" aria-label="Tuning" hidden>
+            <div class="stage">
+                <div class="layer layer-word" data-parallax="0.40">
+                    <span class="word-text" data-word="TUNING">TUNING</span>
+                </div>
+
+                <div class="layer layer-shadow" data-parallax="0.30">
+                    <div class="contact-shadow" style="left: calc(505 * var(--u)); top: calc(542 * var(--u)); width: calc(430 * var(--u)); height: calc(48 * var(--u));"></div>
+                    <div class="contact-shadow contact-shadow-soft" style="left: calc(245 * var(--u)); top: calc(640 * var(--u)); width: calc(160 * var(--u)); height: calc(26 * var(--u));"></div>
+                    <div class="contact-shadow contact-shadow-soft" style="left: calc(1005 * var(--u)); top: calc(630 * var(--u)); width: calc(165 * var(--u)); height: calc(26 * var(--u));"></div>
+                </div>
+
+                <div class="layer layer-centerpiece" data-parallax="0.15">
+                    <img
+                        class="centerpiece-img"
+                        src="assets/centerpiece-tuning.webp"
+                        alt="Billet-aluminum twin-scroll turbocharger fused with high-speed silicon core"
+                        style="left: calc(488 * var(--u)); top: calc(165 * var(--u)); width: calc(464 * var(--u));"
+                        draggable="false"
+                    >
+                </div>
+
+                <div class="layer layer-orbit" data-parallax="0.55">
+                    <div class="orbit-item" style="left: calc(238 * var(--u)); top: calc(172 * var(--u)); width: calc(134 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: -13deg; --bob-dur: 3.5s; --bob-delay: -0.6s;">
+                            <img src="assets/tokens/tune-gauge.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(230 * var(--u)); top: calc(482 * var(--u)); width: calc(174 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: 9deg; --bob-dur: 4.5s; --bob-delay: -2.7s;">
+                            <img src="assets/tokens/tune-intercooler.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(995 * var(--u)); top: calc(158 * var(--u)); width: calc(130 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: 14deg; --bob-dur: 3.9s; --bob-delay: -1.8s;">
+                            <img src="assets/tokens/tune-chip.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(1002 * var(--u)); top: calc(468 * var(--u)); width: calc(172 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: -11deg; --bob-dur: 5.0s; --bob-delay: -3.4s;">
+                            <img src="assets/tokens/tune-bench.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="orbit-item" style="left: calc(378 * var(--u)); top: calc(355 * var(--u)); width: calc(146 * var(--u)); transform: scaleX(-1);">
+                        <div class="orbit-bob" style="--base-rot: -19deg; --bob-dur: 4.1s; --bob-delay: -1.0s;">
+                            <img src="assets/tokens/tune-wrench.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="layer layer-corner" data-parallax="0.75">
+                    <div class="corner-item" style="left: calc(-10 * var(--u)); top: calc(575 * var(--u)); width: calc(250 * var(--u));">
+                        <div class="orbit-bob" style="--base-rot: -10deg; --bob-dur: 4.4s; --bob-delay: -2.0s;">
+                            <img src="assets/tokens/corner-rose.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                    <div class="corner-item" style="left: calc(1280 * var(--u)); top: calc(35 * var(--u)); width: calc(200 * var(--u)); transform: scaleX(-1);">
+                        <div class="orbit-bob" style="--base-rot: 15deg; --bob-dur: 3.7s; --bob-delay: -3.3s;">
+                            <img src="assets/tokens/corner-rose.svg" alt="" draggable="false">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== FIXED PORTFOLIO HUD & CONTROLS ==================== -->
+        <div class="hud" aria-label="Portfolio Navigation">
+            <header class="hud-header">
+                <div class="hud-brand-group hud-reveal" data-stagger="0">
+                    <a href="#builds" class="hud-logo" aria-label="Arjun Portfolio Home">Arjun.</a>
+                    <span class="hud-role-pill">
+                        <span class="hud-status-dot" aria-hidden="true"></span>
+                        <span>Portfolio · 16 y/o Builder</span>
+                    </span>
+                </div>
+
+                <nav class="hud-tabs hud-reveal" data-stagger="1" aria-label="Portfolio Disciplines">
+                    <button type="button" class="hud-tab is-active" data-target="0" aria-current="true">PC Builds</button>
+                    <button type="button" class="hud-tab" data-target="1">Automotive</button>
+                    <button type="button" class="hud-tab" data-target="2">Gaming</button>
+                    <button type="button" class="hud-tab" data-target="3">Tuning</button>
+                    <span class="tab-underline" aria-hidden="true"></span>
+                </nav>
+
+                <div class="hud-utils hud-reveal" data-stagger="2">
+                    <button type="button" class="hud-util-link" data-open-modal="about">About</button>
+                    <span class="hud-divider" aria-hidden="true">|</span>
+                    <button type="button" class="hud-util-link" data-open-modal="connect">Connect</button>
+                </div>
+            </header>
+
+            <!-- Portfolio Discipline Card (Bottom-Left) -->
+            <aside class="hud-portfolio-card hud-reveal" data-stagger="3" aria-live="polite">
+                <div class="hud-card-eyebrow">
+                    <span id="hud-slide-index">01 / 04</span>
+                    <span class="hud-eyebrow-sep">·</span>
+                    <span id="hud-slide-role">HARDWARE &amp; SYSTEMS</span>
+                </div>
+                <h2 id="hud-slide-title" class="hud-card-title">Custom PC Building</h2>
+                <p id="hud-slide-summary" class="hud-card-summary">
+                    High-airflow liquid-cooled rigs &amp; GPU/CPU thermal tuning.
+                </p>
+                <div id="hud-slide-tags" class="hud-card-tags">
+                    <span>Hardline Loops</span>
+                    <span>Silicon Tuning</span>
+                    <span>Zero-Noise</span>
+                </div>
+            </aside>
+
+            <!-- Center Controls: Arrows + CTA + Progress Dots -->
+            <div class="hud-bottom-center hud-reveal" data-stagger="4">
+                <button type="button" class="hud-arrow hud-arrow-prev" aria-label="Previous Slide">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+
+                <button type="button" class="hud-cta" data-open-modal="case-study">
+                    VIEW CASE STUDY
+                </button>
+
+                <button type="button" class="hud-arrow hud-arrow-next" aria-label="Next Slide">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Portfolio Direct Social Dock (Bottom-Right) -->
+            <div class="hud-socials-dock hud-reveal" data-stagger="5" aria-label="Social Links">
+                <a href="https://www.instagram.com/aston_ne.x/" target="_blank" rel="noopener" class="hud-social-btn" title="Instagram @aston_ne.x" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61587141525357" target="_blank" rel="noopener" class="hud-social-btn" title="Facebook Arjun" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                </a>
+                <a href="https://x.com/ThelifeofArjun" target="_blank" rel="noopener" class="hud-social-btn" title="X @ThelifeofArjun" aria-label="Twitter X">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 4l11.733 16h4.267l-11.733 -16z"></path>
+                        <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path>
+                    </svg>
+                </a>
+                <button type="button" class="hud-say-hi" data-open-modal="connect">Say Hi →</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- ==================== GLASS OVERLAY MODALS ==================== -->
+    <div id="modal-backdrop" class="modal-backdrop" hidden>
+        <div id="modal-case-study" class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="cs-title" hidden>
+            <button type="button" class="modal-close" data-close-modal aria-label="Close modal">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <div class="modal-badge" id="cs-badge">01 / HARDWARE</div>
+            <h2 id="cs-title" class="modal-title">Custom PC Building</h2>
+            <p id="cs-desc" class="modal-desc"></p>
+            <ul id="cs-highlights" class="modal-highlights"></ul>
+            <div class="modal-actions">
+                <button type="button" class="modal-btn modal-btn-primary" data-open-modal="connect">Connect with Arjun</button>
+                <button type="button" class="modal-btn modal-btn-ghost" data-close-modal>Back to Portfolio</button>
+            </div>
+        </div>
+
+        <div id="modal-about" class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="about-title" hidden>
+            <button type="button" class="modal-close" data-close-modal aria-label="Close modal">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <div class="modal-badge">
+                <span class="status-dot"></span> Available to Connect
+            </div>
+            <h2 id="about-title" class="modal-title">Hello, I'm Arjun</h2>
+            <p class="modal-subtitle">16-Year-Old Creator &amp; Tech Innovator</p>
+            <p class="modal-desc">
+                I’m a 16-year-old passionate about technology, custom PC building, gaming, and car mechanics.
+                Whether it's fine-tuning PC hardware specs or exploring high-speed automotive engineering,
+                I love building things that push performance limits.
+            </p>
+            <div class="modal-tags">
+                <span class="modal-tag">💻 PC Building</span>
+                <span class="modal-tag">🏎️ Automotive Mechanics</span>
+                <span class="modal-tag">🎮 Esports &amp; Gaming</span>
+                <span class="modal-tag">🚀 Hardware Tuning</span>
+            </div>
+            <div class="modal-actions">
+                <button type="button" class="modal-btn modal-btn-primary" data-open-modal="connect">Let's Connect</button>
+                <button type="button" class="modal-btn modal-btn-ghost" data-close-modal>Back to Portfolio</button>
+            </div>
+        </div>
+
+        <div id="modal-connect" class="modal-panel modal-panel-wide" role="dialog" aria-modal="true" aria-labelledby="connect-title" hidden>
+            <button type="button" class="modal-close" data-close-modal aria-label="Close modal">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <div class="modal-badge">SOCIAL CHANNELS &amp; INQUIRY</div>
+            <h2 id="connect-title" class="modal-title">Let's Connect</h2>
+            <p class="modal-desc">Follow my journey or send me a quick message directly.</p>
+
+            <div class="connect-grid">
+                <div class="social-list">
+                    <div class="social-row">
+                        <div class="social-row-info">
+                            <strong>Instagram</strong>
+                            <span>@aston_ne.x — Setups &amp; stories</span>
+                        </div>
+                        <div class="social-row-btns">
+                            <a href="https://www.instagram.com/aston_ne.x/" target="_blank" rel="noopener" class="mini-btn mini-btn-solid">Visit</a>
+                            <button type="button" class="mini-btn copy-btn" data-copy="aston_ne.x">Copy</button>
+                        </div>
+                    </div>
+                    <div class="social-row">
+                        <div class="social-row-info">
+                            <strong>Facebook</strong>
+                            <span>Arjun — Chats &amp; updates</span>
+                        </div>
+                        <div class="social-row-btns">
+                            <a href="https://www.facebook.com/profile.php?id=61587141525357" target="_blank" rel="noopener" class="mini-btn mini-btn-solid">Visit</a>
+                            <button type="button" class="mini-btn copy-btn" data-copy="https://www.facebook.com/profile.php?id=61587141525357">Copy</button>
+                        </div>
+                    </div>
+                    <div class="social-row">
+                        <div class="social-row-info">
+                            <strong>Twitter (X)</strong>
+                            <span>@ThelifeofArjun — Tech &amp; clips</span>
+                        </div>
+                        <div class="social-row-btns">
+                            <a href="https://x.com/ThelifeofArjun" target="_blank" rel="noopener" class="mini-btn mini-btn-solid">Visit</a>
+                            <button type="button" class="mini-btn copy-btn" data-copy="ThelifeofArjun">Copy</button>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="quick-contact-form" class="quick-form">
+                    <input type="text" id="sender-name" placeholder="Your Name" required>
+                    <input type="text" id="sender-contact" placeholder="Email or Instagram Handle" required>
+                    <textarea id="sender-message" rows="3" placeholder="Hey Arjun, let's talk about..." required></textarea>
+                    <button type="submit" class="modal-btn modal-btn-primary">Send Message 🚀</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite">
+        <span id="toast-message">Copied to clipboard!</span>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
