@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 136" fill="none">
+  <defs>
+    <linearGradient id="paddleCarbon" x1="20" y1="16" x2="112" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A5164"/>
+      <stop offset="100%" stop-color="#181B24"/>
+    </linearGradient>
+    <linearGradient id="paddleMetal" x1="20" y1="50" x2="90" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#758099"/>
+    </linearGradient>
+  </defs>
+  <!-- Shift Paddle Blade -->
+  <path d="M62 18C88 16 112 34 114 68C116 98 96 118 68 118L58 84L62 18Z" fill="url(#paddleCarbon)" stroke="#8892AA" stroke-width="2"/>
+  <path d="M72 30C90 32 102 48 102 68C102 88 90 102 74 104" stroke="#FFBF47" stroke-width="3" stroke-linecap="round"/>
+  <!-- Rotary Encoder Knob -->
+  <circle cx="48" cy="68" r="24" fill="url(#paddleMetal)" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="48" cy="68" r="14" fill="#232836" stroke="#F6C85F" stroke-width="2"/>
+  <line x1="48" y1="68" x2="48" y2="56" stroke="#FFBF47" stroke-width="3" stroke-linecap="round"/>
+</svg>

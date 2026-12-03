@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+  <defs>
+    <radialGradient id="rotorMetal" cx="50%" cy="50%" r="50%">
+      <stop offset="40%" stop-color="#D5DCE8"/>
+      <stop offset="85%" stop-color="#8A95A8"/>
+      <stop offset="100%" stop-color="#535D70"/>
+    </radialGradient>
+    <linearGradient id="caliperRed" x1="82" y1="22" x2="128" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6B4A"/>
+      <stop offset="100%" stop-color="#B82A14"/>
+    </linearGradient>
+  </defs>
+  <!-- Cross-drilled Rotor -->
+  <circle cx="66" cy="70" r="54" fill="url(#rotorMetal)" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="66" cy="70" r="24" fill="#232834" stroke="#68738A" stroke-width="2"/>
+  <circle cx="66" cy="70" r="10" fill="#12151C"/>
+  <!-- Hub Bolts -->
+  <circle cx="66" cy="54" r="2.8" fill="#D5DCE8"/><circle cx="66" cy="86" r="2.8" fill="#D5DCE8"/>
+  <circle cx="50" cy="70" r="2.8" fill="#D5DCE8"/><circle cx="82" cy="70" r="2.8" fill="#D5DCE8"/>
+  <!-- Drilled Cooling Holes -->
+  <g fill="#232834" opacity="0.72">
+    <circle cx="66" cy="24" r="2.2"/><circle cx="66" cy="34" r="2.2"/>
+    <circle cx="34" cy="38" r="2.2"/><circle cx="42" cy="46" r="2.2"/>
+    <circle cx="22" cy="70" r="2.2"/><circle cx="32" cy="70" r="2.2"/>
+    <circle cx="34" cy="102" r="2.2"/><circle cx="42" cy="94" r="2.2"/>
+    <circle cx="66" cy="116" r="2.2"/><circle cx="66" cy="106" r="2.2"/>
+  </g>
+  <!-- 6-Piston Caliper -->
+  <path d="M88 22C112 32 128 56 122 88L102 98C98 74 96 52 78 36L88 22Z" fill="url(#caliperRed)" stroke="#FFB39E" stroke-width="1.5"/>
+  <circle cx="104" cy="44" r="4" fill="#2A120D"/>
+  <circle cx="111" cy="60" r="4" fill="#2A120D"/>
+  <circle cx="110" cy="77" r="4" fill="#2A120D"/>
+</svg>

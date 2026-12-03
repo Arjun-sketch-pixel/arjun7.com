@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="prismGold1" x1="24" y1="14" x2="104" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF0A8"/>
+      <stop offset="50%" stop-color="#F6B83B"/>
+      <stop offset="100%" stop-color="#B86E08"/>
+    </linearGradient>
+    <linearGradient id="prismGold2" x1="64" y1="14" x2="64" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#D98B14" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <!-- Faceted Hex Crest -->
+  <path d="M64 10L110 37V91L64 118L18 91V37L64 10Z" fill="url(#prismGold1)" stroke="#FFF7D6" stroke-width="2"/>
+  <path d="M64 10L110 37L64 64L18 37L64 10Z" fill="url(#prismGold2)"/>
+  <path d="M64 28L90 44V84L64 100L38 84V44L64 28Z" fill="#231D14" stroke="#FFE082" stroke-width="2"/>
+  <!-- Star Emblem -->
+  <path d="M64 43L69.5 56L83 57.5L72.8 66.8L75.8 80L64 73L52.2 80L55.2 66.8L45 57.5L58.5 56L64 43Z" fill="#FFD15C"/>
+</svg>

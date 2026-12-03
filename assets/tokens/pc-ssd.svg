@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 68" fill="none">
+  <defs>
+    <linearGradient id="ssdMetal" x1="0" y1="8" x2="180" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D4D9E6"/>
+      <stop offset="45%" stop-color="#8A92AA"/>
+      <stop offset="100%" stop-color="#484F66"/>
+    </linearGradient>
+    <linearGradient id="ssdDark" x1="0" y1="0" x2="180" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#292F42"/>
+      <stop offset="100%" stop-color="#141722"/>
+    </linearGradient>
+  </defs>
+  <!-- PCB Base -->
+  <rect x="6" y="14" width="166" height="40" rx="5" fill="url(#ssdDark)" stroke="#4C5570" stroke-width="1.5"/>
+  <!-- M.2 Key Notch & Gold Pins -->
+  <rect x="158" y="18" width="14" height="14" rx="2" fill="#E8BA54"/>
+  <rect x="158" y="38" width="14" height="12" rx="2" fill="#E8BA54"/>
+  <!-- Finned CNC Heatsink -->
+  <rect x="18" y="8" width="134" height="52" rx="7" fill="url(#ssdMetal)" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.2"/>
+  <path d="M28 18H142M28 26H142M28 34H142M28 42H142M28 50H142" stroke="#2D3346" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="44" y="21" width="52" height="26" rx="4" fill="#1F2433" stroke="#9AA3BF" stroke-width="1"/>
+  <circle cx="56" cy="34" r="5" fill="#9A88DF"/>
+  <rect x="68" y="31" width="20" height="6" rx="3" fill="#B9C3DE"/>
+</svg>

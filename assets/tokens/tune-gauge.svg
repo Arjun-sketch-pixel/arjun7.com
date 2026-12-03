@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 132" fill="none">
+  <defs>
+    <linearGradient id="boostRim" x1="12" y1="12" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5F7"/>
+      <stop offset="50%" stop-color="#D49AA8"/>
+      <stop offset="100%" stop-color="#6B3E4A"/>
+    </linearGradient>
+    <radialGradient id="boostDial" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2B2127"/>
+      <stop offset="100%" stop-color="#140F12"/>
+    </radialGradient>
+  </defs>
+  <circle cx="66" cy="66" r="58" fill="url(#boostRim)"/>
+  <circle cx="66" cy="66" r="48" fill="url(#boostDial)" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.5"/>
+  <!-- Boost Arc -->
+  <path d="M34 94A40 40 0 1 1 98 94" stroke="#5E4954" stroke-width="6" stroke-linecap="round"/>
+  <path d="M34 94A40 40 0 0 1 94 38" stroke="#FF6B8B" stroke-width="6" stroke-linecap="round"/>
+  <!-- Needle -->
+  <path d="M62 72L96 42L70 64Z" fill="#FF7997"/>
+  <circle cx="66" cy="66" r="8" fill="#F8E4E9" stroke="#2B2127" stroke-width="2"/>
+  <rect x="48" y="84" width="36" height="10" rx="5" fill="#FF6B8B" fill-opacity="0.25" stroke="#FF7997" stroke-width="1"/>
+</svg>

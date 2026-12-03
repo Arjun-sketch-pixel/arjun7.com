@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 132" fill="none">
+  <defs>
+    <radialGradient id="cupShell" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#535B70"/>
+      <stop offset="65%" stop-color="#262A36"/>
+      <stop offset="100%" stop-color="#12141B"/>
+    </radialGradient>
+    <linearGradient id="cupRing" x1="20" y1="20" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD470"/>
+      <stop offset="100%" stop-color="#D98218"/>
+    </linearGradient>
+  </defs>
+  <!-- Headband Yoke -->
+  <path d="M36 22C36 14 44 10 66 10C88 10 96 14 96 22" stroke="#9AA4BC" stroke-width="8" stroke-linecap="round"/>
+  <!-- Outer Cushion -->
+  <ellipse cx="66" cy="70" rx="44" ry="50" fill="#181B24" stroke="#3F4659" stroke-width="3"/>
+  <!-- Brushed Shell -->
+  <ellipse cx="66" cy="70" rx="34" ry="40" fill="url(#cupShell)" stroke="url(#cupRing)" stroke-width="3"/>
+  <!-- Acoustic Grille -->
+  <ellipse cx="66" cy="70" rx="19" ry="24" fill="#141720" stroke="#64708C" stroke-width="1.5"/>
+  <path d="M56 58L76 58M54 66L78 66M54 74L78 74M56 82L76 82" stroke="#F6C85F" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

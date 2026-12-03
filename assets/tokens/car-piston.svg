@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 144" fill="none">
+  <defs>
+    <linearGradient id="pistonHead" x1="18" y1="12" x2="98" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#B9C3D6"/>
+      <stop offset="100%" stop-color="#5B657D"/>
+    </linearGradient>
+    <linearGradient id="conRod" x1="48" y1="74" x2="68" y2="134" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8C97AE"/>
+      <stop offset="100%" stop-color="#3A4254"/>
+    </linearGradient>
+  </defs>
+  <!-- Connecting Rod -->
+  <path d="M49 70H67L72 118C74 128 67 136 58 136C49 136 42 128 44 118L49 70Z" fill="url(#conRod)" stroke="#CBD4E6" stroke-width="1.2"/>
+  <circle cx="58" cy="118" r="10" fill="#171B24" stroke="#9AA5BD" stroke-width="2"/>
+  <!-- Forged Piston Crown -->
+  <rect x="18" y="14" width="80" height="62" rx="10" fill="url(#pistonHead)" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.5"/>
+  <!-- Compression Rings -->
+  <line x1="18" y1="26" x2="98" y2="26" stroke="#2B3242" stroke-width="3"/>
+  <line x1="18" y1="35" x2="98" y2="35" stroke="#2B3242" stroke-width="3"/>
+  <line x1="18" y1="44" x2="98" y2="44" stroke="#E0A844" stroke-width="2"/>
+  <!-- Wrist Pin Boss -->
+  <circle cx="58" cy="59" r="11" fill="#232836" stroke="#D5DCEB" stroke-width="2"/>
+  <circle cx="58" cy="59" r="5" fill="#10131C"/>
+</svg>

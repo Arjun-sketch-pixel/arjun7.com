@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 80" fill="none">
+  <defs>
+    <linearGradient id="wrenchChrome" x1="12" y1="12" x2="164" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#C4CDD9"/>
+      <stop offset="100%" stop-color="#5E697A"/>
+    </linearGradient>
+  </defs>
+  <!-- Handle Grip -->
+  <rect x="14" y="24" width="66" height="32" rx="10" fill="#2A2026" stroke="#FF85A1" stroke-width="2"/>
+  <path d="M26 32V48M36 32V48M46 32V48M56 32V48" stroke="#54424C" stroke-width="3" stroke-linecap="round"/>
+  <!-- Chrome Shaft -->
+  <rect x="76" y="31" width="66" height="18" rx="4" fill="url(#wrenchChrome)"/>
+  <!-- Ratchet Head -->
+  <circle cx="144" cy="40" r="24" fill="url(#wrenchChrome)" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="144" cy="40" r="11" fill="#2A2026" stroke="#FF85A1" stroke-width="2"/>
+</svg>

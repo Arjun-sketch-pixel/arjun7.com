@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 90" fill="none">
+  <defs>
+    <linearGradient id="carbonWing" x1="10" y1="15" x2="170" y2="75" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#485063"/>
+      <stop offset="50%" stop-color="#222633"/>
+      <stop offset="100%" stop-color="#11141C"/>
+    </linearGradient>
+    <linearGradient id="mintEdge" x1="14" y1="45" x2="164" y2="35" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D7F5A8"/>
+      <stop offset="100%" stop-color="#87C752"/>
+    </linearGradient>
+  </defs>
+  <!-- Carbon Aero Winglet -->
+  <path d="M12 52C44 38 112 22 168 18L154 66C106 72 52 72 16 64L12 52Z" fill="url(#carbonWing)" stroke="#75809C" stroke-width="1.5"/>
+  <!-- Endplate -->
+  <path d="M148 12L172 10L162 78L138 74L148 12Z" fill="#181C26" stroke="#9AA5BD" stroke-width="1.5"/>
+  <!-- Leading Edge Accent -->
+  <path d="M16 54C52 40 112 25 162 21" stroke="url(#mintEdge)" stroke-width="3" stroke-linecap="round"/>
+  <!-- Subtle Weave Stripes -->
+  <path d="M44 48L56 62M68 42L80 60M92 36L104 58M116 31L128 55" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10130f">
+  <meta name="description" content="Arjun's portfolio: exploring custom PC building, automotive design, sim racing, and performance technology.">
+  <title>Arjun — Builder, Student & Curious Mind</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/centerpiece-pc.webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Arjun home">A<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a class="nav-contact" href="#contact">Say hello <span>↗</span></a></nav>
+  </header>
+  <main id="home">
+    <section class="hero page-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse-dot"></span> STUDENT · BUILDER · ALWAYS CURIOUS</p>
+        <h1 id="hero-title">I like to know<br>how things <span>work.</span></h1>
+        <p class="hero-summary">I’m Arjun. I explore the intersection of technology, machines, and design—then share what I learn along the way.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span>↓</span></a><a class="text-link" href="#about">A little about me <span>↗</span></a></div>
+        <div class="hero-note"><span class="note-line"></span><span>CURIOUS BY DEFAULT<br>BUILDING STEP BY STEP</span></div>
+      </div>
+      <a class="hero-visual" href="#work" aria-label="Explore featured project: custom PC building"><div class="hero-glow"></div><div class="hero-grid"></div><div class="hero-ring ring-a"></div><div class="hero-ring ring-b"></div><img src="assets/centerpiece-pc.webp" alt="Custom liquid-cooled PC build"><span class="visual-label">01 / THE BUILD LAB</span><span class="visual-arrow">↘</span><span class="visual-chip">SYSTEMS<br>THINKING</span></a>
+      <div class="hero-bottom"><span>BASED IN INDIA</span><span>INTERESTED IN WHAT’S NEXT</span><a href="#work">SCROLL TO EXPLORE ↓</a></div>
+    </section>
+    <section class="work-section page-wrap" id="work" aria-labelledby="work-title">
+      <div class="section-top"><div><p class="eyebrow">CURIOSITY, IN MOTION</p><h2 id="work-title">Things I’m <i>exploring.</i></h2></div><p class="section-note">A few interests that keep me learning, experimenting, and asking better questions.</p></div>
+      <div class="work-grid">
+        <article class="work-card is-active" data-project="0" style="--card-accent:#c6b6f3"><div class="card-image"><img src="assets/centerpiece-pc.webp" alt="Liquid-cooled custom PC" loading="lazy"><span class="card-index">01 / HARDWARE</span><span class="card-graphic" aria-hidden="true">◌</span></div><div class="card-info"><div><h3>Custom PC building</h3><p>Thoughtful components, clean assembly, cooling and thermals.</p></div><a href="#showcase" class="card-link" data-select-project="0" aria-label="View PC building in the 3D showcase">↗</a></div><div class="tags"><span>PC hardware</span><span>Cooling</span><span>Systems</span></div></article>
+        <article class="work-card" data-project="1" style="--card-accent:#a8c69b"><div class="card-image"><img src="assets/centerpiece-car.webp" alt="Performance car and automotive design" loading="lazy"><span class="card-index">02 / AUTOMOTIVE</span><span class="card-graphic" aria-hidden="true">⌁</span></div><div class="card-info"><div><h3>Automotive design</h3><p>Exploring how aerodynamics, materials, and powertrains fit together.</p></div><a href="#showcase" class="card-link" data-select-project="1" aria-label="View automotive design in the 3D showcase">↗</a></div><div class="tags"><span>Engineering</span><span>Design</span></div></article>
+        <article class="work-card" data-project="2" style="--card-accent:#e6c678"><div class="card-image"><img src="assets/centerpiece-gaming.webp" alt="Gaming and sim racing equipment" loading="lazy"><span class="card-index">03 / SIM RACING</span><span class="card-graphic" aria-hidden="true">⌖</span></div><div class="card-info"><div><h3>Gaming &amp; simulation</h3><p>Getting curious about responsive gear, telemetry, and the details behind a good setup.</p></div><a href="#showcase" class="card-link" data-select-project="2" aria-label="View sim racing in the 3D showcase">↗</a></div><div class="tags"><span>Sim racing</span><span>Telemetry</span></div></article>
+        <article class="work-card" data-project="3" style="--card-accent:#df9cae"><div class="card-image"><img src="assets/centerpiece-tuning.webp" alt="Turbocharger and performance hardware" loading="lazy"><span class="card-index">04 / PERFORMANCE</span><span class="card-graphic" aria-hidden="true">⌁</span></div><div class="card-info"><div><h3>Performance, explored</h3><p>Connecting mechanical ideas with tuning, benchmarks, and useful experiments.</p></div><a href="#showcase" class="card-link" data-select-project="3" aria-label="View performance technology in the 3D showcase">↗</a></div><div class="tags"><span>Research</span><span>Benchmarks</span><span>Curiosity</span></div></article>
+      </div>
+    </section>
+    <section class="showcase-section" id="showcase" aria-labelledby="showcase-title">
+      <div class="showcase-wrap"><div class="section-top showcase-heading"><div><p class="eyebrow">A CLOSER LOOK · INTERACTIVE</p><h2 id="showcase-title">Explore the <i>details.</i></h2></div><p class="section-note">Drag the scene, use the arrows, or pick a project. Motion follows your pointer.</p></div>
+        <div class="stage" id="stage" data-project="0" tabindex="0" aria-roledescription="3D project carousel" aria-label="Interactive 3D showcase">
+          <div class="stage-backdrop" aria-hidden="true"></div><div class="stage-floor" aria-hidden="true"></div><div class="stage-orbit orbit-left" aria-hidden="true"></div><div class="stage-orbit orbit-right" aria-hidden="true"></div>
+          <div class="stage-copy"><p id="stage-kicker" class="stage-kicker">01 — HARDWARE &amp; SYSTEMS</p><h3 id="stage-title">Custom PC<br>building.</h3><p id="stage-description">Designing a balanced system is as much about the details you don’t see.</p></div>
+          <div class="stage-object" id="stage-object"><div class="object-aura"></div><img id="stage-image" src="assets/centerpiece-pc.webp" alt="Custom liquid-cooled PC build"><span id="object-label" class="object-label">BUILD / 001</span></div>
+          <div class="stage-spec spec-one"><span>FOCUS</span><strong id="stage-focus">SYSTEMS</strong></div><div class="stage-spec spec-two"><span>MODE</span><strong id="stage-mode">DESIGN</strong></div>
+          <div class="stage-controls"><button type="button" class="stage-arrow" id="stage-prev" aria-label="Previous project">←</button><div class="stage-progress" role="group" aria-label="Choose project"><button type="button" data-stage-to="0" class="is-active" aria-label="Show PC building" aria-current="true"></button><button type="button" data-stage-to="1" aria-label="Show automotive design"></button><button type="button" data-stage-to="2" aria-label="Show gaming and simulation"></button><button type="button" data-stage-to="3" aria-label="Show performance tuning"></button></div><span class="stage-count" id="stage-count">01 <i>/ 04</i></span><button type="button" class="stage-arrow" id="stage-next" aria-label="Next project">→</button></div>
+          <p class="drag-hint"><span>↔</span> DRAG TO EXPLORE</p>
+        </div>
+      </div>
+    </section>
+    <section class="about-section page-wrap" id="about"><div class="about-mark">A<span>.</span></div><div class="about-copy"><p class="eyebrow">THE PERSON BEHIND THE PROJECTS</p><h2>Learning by<br><i>making sense of things.</i></h2><div class="about-columns"><p>I’m a student with a big interest in technology, cars, and how things work. This portfolio is a home for the ideas I’m exploring and the skills I’m building.</p><p>Some interests are hands-on; others start with research and curiosity. I like understanding the details and sharing what I learn along the way.</p></div><div class="interest-tags"><span>PC HARDWARE</span><span>AUTOMOTIVE</span><span>SIM RACING</span><span>CREATIVE TECH</span></div></div></section>
+    <footer id="contact" class="footer"><div class="footer-main page-wrap"><div><p class="eyebrow">OPEN TO GOOD CONVERSATIONS</p><h2>Let’s talk <i>tech.</i></h2><p class="footer-note">Have a favorite build, game, or car? I’d love to hear about it.</p></div><div class="social-block"><p class="eyebrow">FIND ME AROUND THE WEB</p><a href="https://www.instagram.com/aston_ne.x/" target="_blank" rel="noopener noreferrer">Instagram <span>@aston_ne.x</span><b>↗</b></a><a href="https://www.facebook.com/profile.php?id=61587141525357" target="_blank" rel="noopener noreferrer">Facebook <span>Arjun</span><b>↗</b></a><a href="https://x.com/ThelifeofArjun" target="_blank" rel="noopener noreferrer">X / Twitter <span>@ThelifeofArjun</span><b>↗</b></a></div></div><div class="footer-bottom page-wrap"><a class="brand" href="#home">A<span>.</span></a><span>MADE WITH CURIOSITY · 2026</span><a href="#home">BACK TO TOP ↑</a></div></footer>
+  </main>
+</body>
+</html>

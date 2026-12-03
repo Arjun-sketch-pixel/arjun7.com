@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 76" fill="none">
+  <defs>
+    <linearGradient id="ramBody" x1="0" y1="0" x2="180" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3E4458"/>
+      <stop offset="50%" stop-color="#222634"/>
+      <stop offset="100%" stop-color="#141722"/>
+    </linearGradient>
+    <linearGradient id="ramGlow" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DF9FF"/>
+      <stop offset="50%" stop-color="#D7A1FF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="ramGold" x1="0" y1="62" x2="0" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7D37E"/>
+      <stop offset="100%" stop-color="#C89328"/>
+    </linearGradient>
+  </defs>
+  <!-- Top RGB Light Bar -->
+  <rect x="10" y="6" width="160" height="12" rx="4" fill="url(#ramGlow)"/>
+  <rect x="14" y="8" width="152" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.7"/>
+  <!-- Anodized Heatspreader -->
+  <path d="M8 16C8 13.7909 9.79086 12 12 12H168C170.209 12 172 13.7909 172 16V58C172 60.2091 170.209 62 168 62H12C9.79086 62 8 60.2091 8 58V16Z" fill="url(#ramBody)" stroke="#626B88" stroke-width="1.5"/>
+  <!-- Geometric Angular Cuts -->
+  <path d="M20 22H78L90 36H160" stroke="#57607C" stroke-width="2" stroke-linecap="round"/>
+  <path d="M20 48H68L82 32" stroke="#12141E" stroke-width="2" stroke-linecap="round"/>
+  <rect x="24" y="29" width="28" height="10" rx="2" fill="#171A24" stroke="#4D5671" stroke-width="1"/>
+  <rect x="112" y="42" width="40" height="10" rx="2" fill="#171A24" stroke="#4D5671" stroke-width="1"/>
+  <!-- Gold PCB Contact Pins -->
+  <rect x="16" y="62" width="70" height="9" rx="1.5" fill="url(#ramGold)"/>
+  <rect x="94" y="62" width="70" height="9" rx="1.5" fill="url(#ramGold)"/>
+  <path d="M24 62V71M32 62V71M40 62V71M48 62V71M56 62V71M64 62V71M72 62V71M80 62V71M102 62V71M110 62V71M118 62V71M126 62V71M134 62V71M142 62V71M150 62V71M158 62V71" stroke="#8F6510" stroke-width="1.2"/>
+</svg>

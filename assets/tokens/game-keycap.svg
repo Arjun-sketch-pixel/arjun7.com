@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="keyCap" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3C4252"/>
+      <stop offset="100%" stop-color="#1A1D26"/>
+    </linearGradient>
+    <linearGradient id="keyTop" x1="28" y1="22" x2="100" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#525A70"/>
+      <stop offset="100%" stop-color="#272C38"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Key Base -->
+  <rect x="14" y="20" width="100" height="94" rx="20" fill="url(#keyCap)" stroke="#707B96" stroke-width="2"/>
+  <!-- Sculpted Dish Top -->
+  <rect x="26" y="24" width="76" height="68" rx="14" fill="url(#keyTop)" stroke="#8B96B2" stroke-opacity="0.6" stroke-width="1.5"/>
+  <!-- Amber Backlit Legend -->
+  <path d="M46 46L54 70L64 52L74 70L82 46" stroke="#FFC457" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Under-glow Accent -->
+  <rect x="34" y="100" width="60" height="4" rx="2" fill="#FFBD4A" opacity="0.85"/>
+</svg>

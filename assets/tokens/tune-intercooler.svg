@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 92" fill="none">
+  <defs>
+    <linearGradient id="icBody" x1="12" y1="12" x2="164" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+    <linearGradient id="icCoral" x1="12" y1="16" x2="164" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF8DA6"/>
+      <stop offset="100%" stop-color="#D94B6B"/>
+    </linearGradient>
+  </defs>
+  <!-- Side End-Tanks -->
+  <rect x="8" y="18" width="26" height="56" rx="8" fill="url(#icCoral)" stroke="#FFD1DC" stroke-width="1.5"/>
+  <rect x="142" y="18" width="26" height="56" rx="8" fill="url(#icCoral)" stroke="#FFD1DC" stroke-width="1.5"/>
+  <!-- Core Fins -->
+  <rect x="30" y="12" width="116" height="68" rx="6" fill="url(#icBody)" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="1.5"/>
+  <path d="M36 22H140M36 30H140M36 38H140M36 46H140M36 54H140M36 62H140M36 70H140" stroke="#334155" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+  <path d="M46 14V78M66 14V78M88 14V78M110 14V78M130 14V78" stroke="#94A3B8" stroke-opacity="0.5" stroke-width="1.5"/>
+</svg>

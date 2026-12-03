@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 124" fill="none">
+  <defs>
+    <linearGradient id="cpuSubstrate" x1="10" y1="10" x2="114" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D6A5F"/>
+      <stop offset="100%" stop-color="#193B36"/>
+    </linearGradient>
+    <linearGradient id="cpuIHS" x1="26" y1="26" x2="98" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2F5FA"/>
+      <stop offset="50%" stop-color="#B8C2D6"/>
+      <stop offset="100%" stop-color="#7B869E"/>
+    </linearGradient>
+  </defs>
+  <!-- Substrate -->
+  <rect x="10" y="10" width="104" height="104" rx="14" fill="url(#cpuSubstrate)" stroke="#53B8A6" stroke-width="2"/>
+  <!-- Gold SMD Pads -->
+  <rect x="18" y="18" width="6" height="6" rx="1" fill="#F2C96B"/>
+  <rect x="100" y="18" width="6" height="6" rx="1" fill="#F2C96B"/>
+  <rect x="18" y="100" width="6" height="6" rx="1" fill="#F2C96B"/>
+  <rect x="100" y="100" width="6" height="6" rx="1" fill="#F2C96B"/>
+  <!-- Heat Spreader -->
+  <path d="M28 24H96L102 32V92L96 100H28L22 92V32L28 24Z" fill="url(#cpuIHS)" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.5"/>
+  <!-- Silicon Die Etch -->
+  <rect x="44" y="44" width="36" height="36" rx="6" fill="#2A3144" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.2"/>
+  <circle cx="62" cy="62" r="8" fill="#8A79D6" fill-opacity="0.45"/>
+</svg>
